@@ -1,0 +1,1 @@
+Para este git se utilizaron muchas de las funciones y variables que hemos visto en clase, pero a la hora de añadir el modo oscuro decidi optar por cambiar por completo la interfaz, ya que a fin de cuentas cuando seleccionamos un modo oscuro casi siempre tenemos la finalidad de ver que toda la interfaz cambie, y ya era eso, basicamente me compliqué más la vida
