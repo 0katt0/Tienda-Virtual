@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Música - Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Acorde Studio - Tienda Musical</a>
+    <nav class="menu">
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Carrito (<span id="contador-carrito">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<div class="controles-accesibilidad">
+    <div class="grupo-controles">
+        <strong>Tamaño de letra:</strong>
+        <button type="button" id="btn-disminuir">A-</button>
+        <button type="button" id="btn-normal">A</button>
+        <button type="button" id="btn-aumentar">A+</button>
+    </div>
+    <div class="grupo-controles">
+        <strong>Fondo:</strong>
+        <button type="button" id="btn-fondo-gris">Gris</button>
+        <button type="button" id="btn-fondo-azul">Azul Claro</button>
+        <button type="button" id="btn-fondo-oscuro">Oscuro</button>
+    </div>
+</div>
+
+<main>
+    <section style="text-align: center;">
+        <h1>Bienvenido a Acorde Studio</h1>
+        <p>Instrumentos musicales, equipos de estudio y accesorios para músicos y estudiantes.</p>
+        <a href="catalogo.html" class="boton">Explorar Catálogo Musical</a>
+    </section>
+
+    <section>
+        <h2>Instrumentos Destacados</h2>
+        <div class="grid-productos">
+            <article class="tarjeta-producto">
+                <div>
+                    <img class="imagen-producto" src="img/guitarra-acustica.jpg" alt="Guitarra Acústica Clásica">
+                    <h3>Guitarra Acústica Clásica</h3>
+                    <p>Cuerpo de madera de abeto con cuerdas de nylon, ideal para estudio.</p>
+                </div>
+                <div>
+                    <p class="precio">$420.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Guitarra Acústica Clásica', 420000)">Agregar al carrito</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto">
+                <div>
+                    <img class="imagen-producto" src="img/teclado-midi.jpg" alt="Teclado Controlador MIDI">
+                    <h3>Teclado Controlador MIDI</h3>
+                    <p>61 teclas sensibles al tacto con conexión USB para producción musical.</p>
+                </div>
+                <div>
+                    <p class="precio">$680.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Teclado Controlador MIDI', 680000)">Agregar al carrito</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto">
+                <div>
+                    <img class="imagen-producto" src="img/audifonos.jpg" alt="Audífonos de Monitoreo">
+                    <h3>Audífonos de Monitoreo</h3>
+                    <p>Sonido plano y aislamiento acústico para grabación y mezcla.</p>
+                </div>
+                <div>
+                    <p class="precio">$210.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Audífonos de Monitoreo', 210000)">Agregar al carrito</button>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Acorde Studio - Proyecto de Programación de Interfaces Gráficas - 2026</p>
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Académica - Carrito</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Acorde Studio - Tienda Musical</a>
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html" class="activo">Carrito (<span id="contador-carrito">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<div class="controles-accesibilidad">
+    <div class="grupo-controles">
+        <strong>Tamaño de letra:</strong>
+        <button type="button" id="btn-disminuir">A-</button>
+        <button type="button" id="btn-normal">A</button>
+        <button type="button" id="btn-aumentar">A+</button>
+    </div>
+    <div class="grupo-controles">
+        <strong>Fondo:</strong>
+        <button type="button" id="btn-fondo-gris">Gris</button>
+        <button type="button" id="btn-fondo-azul">Azul Claro</button>
+        <button type="button" id="btn-fondo-oscuro">Oscuro</button>
+    </div>
+</div>
+
+<main>
+    <section>
+        <h1>Resumen de tu Carrito</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpo-carrito"></tbody>
+        </table>
+
+        <p><strong>Total a pagar: <span id="total-compra">$0</span></strong></p>
+        <button type="button" id="btn-vaciar" class="boton-peligro">Vaciar Carrito</button>
+    </section>
+
+    <section>
+        <h2>Finalizar Compra</h2>
+        <form id="form-pago" class="formulario">
+            <label>
+                Nombre completo del comprador:
+                <input type="text" name="cliente" required>
+            </label>
+            <label>
+                Dirección de entrega:
+                <input type="text" name="direccion" required>
+            </label>
+            <label>
+                Método de pago:
+                <select name="metodo">
+                    <option value="tarjeta">Tarjeta Débito / Crédito</option>
+                    <option value="transferencia">Transferencia Bancaria</option>
+                    <option value="contraentrega">Pago Contra Entrega</option>
+                </select>
+            </label>
+            <button type="submit">Confirmar Pedido</button>
+        </form>
+        <p id="estado-pago" class="mensaje" hidden></p>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto de Programación de Interfaces Gráficas - 2026</p>
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Música - Catálogo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Acorde Studio - Tienda Musical</a>
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html" class="activo">Catálogo</a>
+        <a href="carrito.html">Carrito (<span id="contador-carrito">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<div class="controles-accesibilidad">
+    <div class="grupo-controles">
+        <strong>Tamaño de letra:</strong>
+        <button type="button" id="btn-disminuir">A-</button>
+        <button type="button" id="btn-normal">A</button>
+        <button type="button" id="btn-aumentar">A+</button>
+    </div>
+    <div class="grupo-controles">
+        <strong>Fondo:</strong>
+        <button type="button" id="btn-fondo-gris">Gris</button>
+        <button type="button" id="btn-fondo-azul">Azul Claro</button>
+        <button type="button" id="btn-fondo-oscuro">Oscuro</button>
+    </div>
+</div>
+
+<main>
+    <section>
+        <h1>Catálogo de Instrumentos y Audio</h1>
+        <label style="max-width: 300px;">
+            Filtrar por categoría:
+            <select id="filtro-categoria">
+                <option value="todos">Todas las categorías</option>
+                <option value="cuerdas">Cuerdas</option>
+                <option value="percusion">Percusión y Teclados</option>
+                <option value="audio">Audio y Estudio</option>
+            </select>
+        </label>
+
+        <div class="grid-productos">
+            <article class="tarjeta-producto" data-categoria="cuerdas">
+                <div>
+                    <img class="imagen-producto" src="img/guitarra-acustica.jpg" alt="Guitarra Acústica">
+                    <h3>Guitarra Acústica Clásica</h3>
+                    <p>Categoría: Cuerdas</p>
+                </div>
+                <div>
+                    <p class="precio">$420.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Guitarra Acústica Clásica', 420000)">Agregar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto" data-categoria="cuerdas">
+                <div>
+                    <img class="imagen-producto" src="img/guitarra-electrica.jpg" alt="Guitarra Eléctrica">
+                    <h3>Guitarra Eléctrica Stratocaster</h3>
+                    <p>Categoría: Cuerdas</p>
+                </div>
+                <div>
+                    <p class="precio">$1.150.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Guitarra Eléctrica Stratocaster', 1150000)">Agregar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto" data-categoria="percusion">
+                <div>
+                    <img class="imagen-producto" src="img/teclado-midi.jpg" alt="Teclado MIDI">
+                    <h3>Teclado Controlador MIDI</h3>
+                    <p>Categoría: Percusión y Teclados</p>
+                </div>
+                <div>
+                    <p class="precio">$680.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Teclado Controlador MIDI', 680000)">Agregar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto" data-categoria="percusion">
+                <div>
+                    <img class="imagen-producto" src="img/bateria.jpg" alt="Batería Acústica">
+                    <h3>Batería Acústica 5 Piezas</h3>
+                    <p>Categoría: Percusión y Teclados</p>
+                </div>
+                <div>
+                    <p class="precio">$2.300.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Batería Acústica 5 Piezas', 2300000)">Agregar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto" data-categoria="audio">
+                <div>
+                    <img class="imagen-producto" src="img/audifonos.jpg" alt="Audífonos Estudio">
+                    <h3>Audífonos de Monitoreo</h3>
+                    <p>Categoría: Audio y Estudio</p>
+                </div>
+                <div>
+                    <p class="precio">$210.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Audífonos de Monitoreo', 210000)">Agregar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta-producto" data-categoria="audio">
+                <div>
+                    <img class="imagen-producto" src="img/microfono.jpg" alt="Micrófono Condensador">
+                    <h3>Micrófono de Condensador</h3>
+                    <p>Categoría: Audio y Estudio</p>
+                </div>
+                <div>
+                    <p class="precio">$340.000</p>
+                    <button type="button" onclick="agregarAlCarrito('Micrófono de Condensador', 340000)">Agregar</button>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Acorde Studio - Proyecto de Programación de Interfaces Gráficas - 2026</p>
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>

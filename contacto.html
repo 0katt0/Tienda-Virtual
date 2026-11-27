@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Académica - Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Acorde Studio - Tienda Musical</a>
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Carrito (<span id="contador-carrito">0</span>)</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+</header>
+
+<div class="controles-accesibilidad">
+    <div class="grupo-controles">
+        <strong>Tamaño de letra:</strong>
+        <button type="button" id="btn-disminuir">A-</button>
+        <button type="button" id="btn-normal">A</button>
+        <button type="button" id="btn-aumentar">A+</button>
+    </div>
+    <div class="grupo-controles">
+        <strong>Fondo:</strong>
+        <button type="button" id="btn-fondo-gris">Gris</button>
+        <button type="button" id="btn-fondo-azul">Azul Claro</button>
+        <button type="button" id="btn-fondo-oscuro">Oscuro</button>
+    </div>
+</div>
+
+<main>
+    <section>
+        <h1>Preguntas Frecuentes (FAQ)</h1>
+        <details>
+            <summary>¿Cuánto tardan los envíos?</summary>
+            <p>Los envíos nacionales tardan entre 2 y 4 días hábiles después de confirmado el pedido.</p>
+        </details>
+        <details>
+            <summary>¿Los productos cuentan con garantía?</summary>
+            <p>Sí, todos los equipos tecnológicos tienen 1 año de garantía directa.</p>
+        </details>
+        <details>
+            <summary>no mas preguntas me quede sin presupuesto</summary>
+            <p>si muchas gracias</p>
+        </details>
+    </section>
+
+    <section>
+        <h1>Formulario de Atención al Cliente</h1>
+        <form id="form-contacto" class="formulario">
+            <label>
+                Tu nombre:
+                <input type="text" name="nombre" required>
+            </label>
+            <label>
+                Correo electrónico:
+                <input type="email" name="correo" required>
+            </label>
+            <label>
+                Mensaje o consulta:
+                <textarea name="mensaje" rows="4" required></textarea>
+            </label>
+            <button type="submit">Enviar Consulta</button>
+        </form>
+        <p id="estado-contacto" class="mensaje" hidden></p>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto de Programación de Interfaces Gráficas - 2026</p>
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>
